@@ -14,5 +14,7 @@ SECRET_KEY = 'key_example'
 ## Local set up:
 
 $ pip install -r requirements.txt
+
 $ python manage.py migrate
+
 $ python manage.py runserver
